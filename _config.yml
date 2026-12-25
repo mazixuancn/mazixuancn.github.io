@@ -7,7 +7,7 @@ title: Hexo
 subtitle: 'mzx'
 description: ''
 keywords:
-author: John Doe
+author: Zixuan Ma
 language: en
 timezone: ''
 
@@ -97,7 +97,6 @@ ignore:
 # Extensions
 ## Plugins: https://hexo.io/plugins/
 ## Themes: https://hexo.io/themes/
-## theme: landscape
 theme: butterfly
 ## theme: hexo-theme-redefine
 
